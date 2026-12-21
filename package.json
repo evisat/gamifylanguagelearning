@@ -9,7 +9,7 @@
     "paper": "^0.12.4"
   },
   "devDependencies": {
-    "papaparse": "^5.2.0",
+    "papaparse": "^5.7.1",
     "tachyons": "^4.10.0"
   }
 }
